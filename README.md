@@ -8,6 +8,10 @@
 
 MDT Enhanced ist eine unabhängige Erweiterung für Mythic Dungeon Tools (MDT) in World of Warcraft Retail. Das Addon ergänzt die Dungeon-Karte um Routenpfeile, Pull-Informationen, Gruppenplanung und deine persönliche Mythic+-Erfahrung. Es richtet sich an Tanks, Heiler und Schadensausteiler, die ihre Routen bewusst planen und gemeinsam verbessern möchten.
 
+## Entwicklungsstand: 0.6.15-alpha
+
+Zusammengeführter WCL-freier Entwicklungsstand mit Peer-Versionsprüfung, GPLv2 und privater Offline-Analytics. Noch keine Testerfreigabe.
+
 ## Aktuelle Testversion: 0.6.13-alpha
 
 **Downloadstatus:** PAUSIERT
@@ -54,3 +58,5 @@ Entwickelt von **1982Chris**. MDT Enhanced ist ein eigenständiges, inoffizielle
 ## Synchronisierung der Projektseiten
 
 Die freigegebene öffentliche README, `CHANGELOG.md`, verlinkte Tester-ZIPs und Lizenzdateien im Hauptbranch sind die gemeinsame Quelle. Das GitHub-Testerportal und die [Projekt-Site](https://mdt-enhanced.cleverdingo1024.chatgpt.site) prüfen beim Öffnen, bei erneutem Fokus und alle fünf Minuten bei sichtbarer Seite den aktuellen Versionsstand. Bei unvollständigen Releases oder nicht erreichbarer Quelle bleibt der letzte Stand gekennzeichnet; Testerberichte und private Entwicklung bleiben getrennt. Statische Funktions-, Roadmap- und Rechtshinweise werden separat abgeglichen.
+
+Das Testerportal dient der Vorveröffentlichungsphase. MDTE ist das Hauptprojekt; zentrale freiwillige Combatlog-Datensammlung für das Vorhersagemodell ist geplant. Analytics kann später eigenständig werden.

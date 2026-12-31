@@ -2,6 +2,10 @@
 
 Die Versionshistorie dokumentiert nachvollziehbar umgesetzte Änderungen. Frühere Entwicklungsstände sind dokumentiert. Nur ausdrücklich verlinkte Tester-Versionen stehen als Download bereit.
 
+## 0.6.15-alpha – Entwicklungsstand (31.12.2026)
+
+- Zusammengeführte Entwicklung: Peer-Versionsabgleich aus 0.6.14, GPLv2, lokale WCL-freie Messpakete, private Offline-Analytics und lokales Discord-Export-Lab. Noch keine Testerfreigabe, keine zentrale Datenbank, kein Upload.
+
 ## Datenstrategie – 31.12.2026
 
 - MDTE Analytics: ausschließlich lokale Blizzard-Kampflogs im neuen Entwicklungsstand; WCL-Import gesperrt. 22 automatisierte Python-Tests und ein JS-DOM-Test bestanden. Private Offline-Run-Auswertung mit Build-/Saison-/Dungeon-/Key-Filtern, Pull-Kandidaten und Zauberstatistiken; kein Upload. Browser- und WoW-Praxisabnahme ausstehend.

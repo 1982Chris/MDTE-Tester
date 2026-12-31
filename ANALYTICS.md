@@ -17,3 +17,5 @@ Stand: 31.12.2026
 Das bestehende MDT-Erfordernis bleibt unverändert. Persönliche Rohlogs werden nicht hochgeladen; eine zentrale Statistikplattform ist noch nicht verfügbar.
 
 Die private Offline-Ansicht verwendet nur lokale abgeschlossene Keys. Der beobachtete Todesanteil für passende Pull-Kandidaten wird erst ab zehn verschiedenen Runs und eindeutig zugeordneter Saison angezeigt. Keine Prognose oder Aussage über persönliche Tode; keine Änderung des Risikoscores.
+
+**Priorität:** MDTE ist das Hauptprojekt. Zentrale freiwillige Combatlog-Datensammlung für das Vorhersagemodell ist geplant. Eigenständiges Analytics-Portal erst später optional; Testerportal nur für die Vorveröffentlichungsphase. Kein Upload aktiv.
