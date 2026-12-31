@@ -10,11 +10,15 @@ MDT Enhanced ist eine unabhängige Erweiterung für Mythic Dungeon Tools (MDT) i
 
 ## Aktuelle Testversion: 0.6.13-alpha
 
+**Downloadstatus:** PAUSIERT
+
+Historischer Versionsstand. Downloads vorübergehend zurückgezogen; WCL-freier Entwicklungsstand wird praktisch geprüft.
+
 - **Kompatibilität:** vorgesehen für WoW Retail 12.1.5 / 12.1.7 und Mythic Dungeon Tools 6.3.39.
 - **Voraussetzung:** Mythic Dungeon Tools muss installiert und aktiviert sein.
 - **Status:** Alpha. Die vollständige praktische Abnahme steht noch aus.
 
-[Testerportal öffnen](https://1982chris.github.io/MDTE-Tester/) · [Testversion herunterladen (ZIP)](https://1982chris.github.io/MDTE-Tester/MDT_Enhanced_0.6.13-alpha_Tester.zip) · [Changelog](CHANGELOG.md)
+[Testerportal öffnen](https://1982chris.github.io/MDTE-Tester/) · [Changelog](CHANGELOG.md)
 
 ## Funktionen
 
@@ -25,14 +29,14 @@ MDT Enhanced ist eine unabhängige Erweiterung für Mythic Dungeon Tools (MDT) i
 - **Persönliche Statistik:** WoW-Saisonhistorie des Charakters (auch Runs vor Installation), getrennte MDTE-Messungen und aufklappbare Instanz-/Key-Stufen im Spiel-Popup. Historische Todeszahlen sind nicht verfügbar.
 - **Community Sync:** standardmäßig aktiver, abschaltbarer Austausch numerischer Key-Zusammenfassungen zwischen MDTE-Nutzern in der Gruppe, außerhalb von Instanzen und Kampf. Passende Stichproben können einen begrenzten Dungeon-Zeitdruckzuschlag liefern; keine validierte Prognose einzelner Pulls.
 - **Zwischen-Pull-Bewertung:** berücksichtigt lesbare Bereitschaft der Gruppe und eigene nachweisbar verfügbare oder nicht verfügbare Cooldowns außerhalb des Kampfes. Andere Spieler-CDs bleiben unbekannt.
-- **Messdaten:** aggregierte WarcraftLogs-Zauberbeobachtungen werden mitgeliefert; der Patchstand ist nicht gesichert. Das Pull-Messdatenpaket ist noch leer.
+- **Messdaten:** historische Versionen enthielten WCL-Zauberbeobachtungen. Neuer Entwicklungsstand: ausschließlich lokale Kampflogs, lokale Statistiken und kein WCL-Import.
 - **Benutzeroberfläche:** öffnet zusammen mit MDT und lässt sich andocken oder frei positionieren; Designanpassung an unterstützte MDT-Darstellungen.
 
-Hinweis zu den bestehenden Testpaketen: Sie entstanden vor der Lizenzdokumentation. Die Warcraft-Logs-Datenrechte sind separat zu klären; es handelt sich nicht um neu freigegebene Pakete.
+Die alten Testpakete wurden aus der aktuellen Download-Verteilung entfernt. Eine WCL-freie Testversion folgt nach praktischer Abnahme. [MDTE Analytics – Roadmap](ANALYTICS.md).
 
 ## Installation
 
-1. Die aktuelle Tester-ZIP herunterladen und entpacken.
+1. Nach erneuter Freigabe die aktuelle Tester-ZIP herunterladen und entpacken.
 2. Den Ordner `MDTEnhanced` nach `World of Warcraft/_retail_/Interface/AddOns/` kopieren.
 3. WoW starten und sowohl MDT als auch MDT Enhanced aktivieren.
 4. `/mdt` oder `/mdte` verwenden, um die Planung zu öffnen. Über **Eigene Statistik** im Pulls-Reiter oder `/mdtestats` das Statistikfenster öffnen. WoW nach dem Update vollständig neu starten.

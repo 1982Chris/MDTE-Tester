@@ -22,3 +22,6 @@ Die Rechte an den in älteren Paketen enthaltenen aggregierten Warcraft-Logs-Mes
 ## English summary
 
 MDTE's own addon code and associated source/generation scripts are licensed under GPL-2.0-only. Upstream MDT materials remain subject to their existing license. Third-party data, assets, marks and the independent portal are not blanket-relicensed. Historical tester packages predate this documentation; their full licensing and data provenance must be verified before a new release. See the full GPL text and the third-party notices.
+
+## Datenstrategie – 31.12.2026
+Warcraft-Logs-Import im neuen Entwicklungsstand deaktiviert. Historische Tester-Downloads zurückgezogen; Quellcode GPL-2.0-only. Neue Messwerte ausschließlich lokal aus Blizzard-Kampflogs. Community-Datenbank noch nicht umgesetzt.

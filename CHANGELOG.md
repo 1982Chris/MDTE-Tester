@@ -2,20 +2,24 @@
 
 Die Versionshistorie dokumentiert nachvollziehbar umgesetzte Änderungen. Frühere Entwicklungsstände sind dokumentiert. Nur ausdrücklich verlinkte Tester-Versionen stehen als Download bereit.
 
+## Datenstrategie – 31.12.2026
+
+- MDTE Analytics: ausschließlich lokale Blizzard-Kampflogs im neuen Entwicklungsstand; WCL-Import gesperrt. 14 automatisierte Collector-Tests bestanden. Lokale Statistik, kein Upload.
+- Historische Downloads pausiert; WoW-Praxisabnahme und Community-Infrastruktur offen. [Roadmap](ANALYTICS.md).
+
 ## Lizenzhinweis – 31.12.2026
 
 - Addon-Code: GPL-2.0-only. [Lizenz & Credits](LICENSING.md) · [Vollständiger Lizenztext](LICENSE) · [Drittanbieter-Hinweise](THIRD_PARTY_NOTICES.md).
 - Dokumentationsupdate; keine neue Addon-Version. Bestehende ZIPs sind historische Testerpakete; WCL-Datenrechte und vollständige Paketdokumentation stehen noch zur Klärung aus.
 
-## 0.6.13-alpha - 31.12.2026 · aktuelle Testversion
+## 0.6.13-alpha - 31.12.2026 · historische Testversion
 
 - Automatische Anzeige der verfügbaren Mythic+-Saisonhistorie des aktuellen Charakters, einschließlich Runs vor Addon-Installation.
 - Getrennte Ansicht der eigenen MDTE-Messungen: keine Addition beider Quellen, keine doppelten Runs durch Vermischung.
 - Automatische Aktualisierung; historische Todeszahlen nicht verfügbar. Unvollständige/unlesbare Einträge werden ausgelassen.
 - Praktische Abnahme im WoW-Client und Lua-Laufzeittests stehen noch aus.
 
-[Tester-ZIP 0.6.13-alpha herunterladen](MDT_Enhanced_0.6.13-alpha_Tester.zip)
-
+Download zurückgezogen (historisches WCL-Datenpaket).
 ## 0.6.12-alpha - 31.12.2026
 - Verschiebbares Statistik-Popup im dunklen Gold-Design mit Instanz-/Key-Stufen, Quote ab fünf Runs und beobachteten Todeszahlen.
 
@@ -49,8 +53,7 @@ Die Versionshistorie dokumentiert nachvollziehbar umgesetzte Änderungen. Frühe
 - Kleine Stichproben werden gekennzeichnet; eigene Abschlussdaten sind noch keine konkrete Pull-Gefahrenprognose.
 - WCL-Beobachtungen haben keinen gesicherten Patchstand; Grund- und Gruppengefahr bleiben Planungsmodelle.
 
-[Tester-ZIP 0.6.6-alpha herunterladen](MDT_Enhanced_0.6.6-alpha_Tester.zip)
-
+Download zurückgezogen (historisches WCL-Datenpaket).
 ## 0.6.5-alpha – 31.12.2026
 
 ### Verbessert

@@ -20,3 +20,6 @@
 World of Warcraft, Blizzard sowie zugehörige Inhalte und Marken gehören ihren jeweiligen Rechteinhabern. Spielinterne Ressourcen werden referenziert, nicht als eigene Assets lizenziert. ElvUI wird optional über vorhandene Darstellungswerte angesprochen; keine ElvUI-Bibliothek wird im geprüften Addon-Paket mitgeliefert. MDTE ist nicht offiziell mit Blizzard, Nnoggie oder RPGLogs verbunden.
 
 Die unabhängige Portal-Gestaltung und eingebettete Bilder sind nicht Gegenstand der Addon-GPL-Lizenz. Weitere Abhängigkeiten und Bildherkünfte vor Veröffentlichung separat dokumentieren.
+
+## Datenstrategie – 31.12.2026
+Warcraft-Logs-Import im neuen Entwicklungsstand deaktiviert. Historische Tester-Downloads zurückgezogen; Quellcode GPL-2.0-only. Neue Messwerte ausschließlich lokal aus Blizzard-Kampflogs. Community-Datenbank noch nicht umgesetzt.
