@@ -4,13 +4,13 @@
 
 MDT Enhanced ist eine unabhängige Erweiterung für Mythic Dungeon Tools (MDT) in World of Warcraft Retail. Das Addon ergänzt die Dungeon-Karte um Routenpfeile, Pull-Informationen, Gruppenplanung und deine persönliche Mythic+-Erfahrung. Es richtet sich an Tanks, Heiler und Schadensausteiler, die ihre Routen bewusst planen und gemeinsam verbessern möchten.
 
-## Aktuelle Testversion: 0.6.6-alpha
+## Aktuelle Testversion: 0.6.13-alpha
 
 - **Kompatibilität:** vorgesehen für WoW Retail 12.1.5 / 12.1.7 und Mythic Dungeon Tools 6.3.39.
 - **Voraussetzung:** Mythic Dungeon Tools muss installiert und aktiviert sein.
 - **Status:** Alpha. Die vollständige praktische Abnahme steht noch aus.
 
-[Testerportal öffnen](https://1982chris.github.io/MDTE-Tester/) · [Testversion herunterladen (ZIP)](https://1982chris.github.io/MDTE-Tester/MDT_Enhanced_0.6.6-alpha_Tester.zip) · [Changelog](CHANGELOG.md)
+[Testerportal öffnen](https://1982chris.github.io/MDTE-Tester/) · [Testversion herunterladen (ZIP)](https://1982chris.github.io/MDTE-Tester/MDT_Enhanced_0.6.13-alpha_Tester.zip) · [Changelog](CHANGELOG.md)
 
 ## Funktionen
 
@@ -18,7 +18,10 @@ MDT Enhanced ist eine unabhängige Erweiterung für Mythic Dungeon Tools (MDT) i
 - **Gegner und Fähigkeiten:** Informationen zu bekannten Gegnerzaubern, wichtigen Unterbrechungen, CC und Effekten mit WoW-Zaubertooltips.
 - **Gefahrenanalyse:** nachvollziehbare Grund- und Gruppengefahr als Planungsmodell; fehlende Daten werden gekennzeichnet. Keine Garantie für Schaden, Erfolg oder tatsächliche Cooldown-Verfügbarkeit.
 - **Aktuelle Gruppe und Simulation:** erkannte Rollen und Fähigkeiten sowie frei zusammenstellbare Fünfergruppen und gespeicherte Vorlagen.
-- **Persönliche Key-Erfahrung:** abgeschlossene eigene Mythic+-Runs werden lokal nach Dungeon und Key-Stufe ausgewertet; die praktische Abnahme dieser Funktion steht noch aus.
+- **Persönliche Statistik:** WoW-Saisonhistorie des Charakters (auch Runs vor Installation), getrennte MDTE-Messungen und aufklappbare Instanz-/Key-Stufen im Spiel-Popup. Historische Todeszahlen sind nicht verfügbar.
+- **Community Sync:** standardmäßig aktiver, abschaltbarer Austausch numerischer Key-Zusammenfassungen zwischen MDTE-Nutzern in der Gruppe, außerhalb von Instanzen und Kampf. Passende Stichproben können einen begrenzten Dungeon-Zeitdruckzuschlag liefern; keine validierte Prognose einzelner Pulls.
+- **Zwischen-Pull-Bewertung:** berücksichtigt lesbare Bereitschaft der Gruppe und eigene nachweisbar verfügbare oder nicht verfügbare Cooldowns außerhalb des Kampfes. Andere Spieler-CDs bleiben unbekannt.
+- **Messdaten:** aggregierte WarcraftLogs-Zauberbeobachtungen werden mitgeliefert; der Patchstand ist nicht gesichert. Das Pull-Messdatenpaket ist noch leer.
 - **Benutzeroberfläche:** öffnet zusammen mit MDT und lässt sich andocken oder frei positionieren; Designanpassung an unterstützte MDT-Darstellungen.
 
 ## Installation
@@ -26,7 +29,11 @@ MDT Enhanced ist eine unabhängige Erweiterung für Mythic Dungeon Tools (MDT) i
 1. Die aktuelle Tester-ZIP herunterladen und entpacken.
 2. Den Ordner `MDTEnhanced` nach `World of Warcraft/_retail_/Interface/AddOns/` kopieren.
 3. WoW starten und sowohl MDT als auch MDT Enhanced aktivieren.
-4. `/mdt` oder `/mdte` verwenden, um die Planung zu öffnen. Mit `/mdtestats` die persönliche Key-Statistik aufrufen.
+4. `/mdt` oder `/mdte` verwenden, um die Planung zu öffnen. Über **Eigene Statistik** im Pulls-Reiter oder `/mdtestats` das Statistikfenster öffnen. WoW nach dem Update vollständig neu starten.
+
+## Datenschutz und Einstellungen
+
+Historische WoW-Daten werden nur angezeigt und nicht in den Community-Datenbestand übernommen. Der Community-Austausch nutzt den WoW-Gruppenkanal; keine Namen, GUIDs oder Rohlogs im Datensatz, der Absender ist technisch erkennbar. Sync lässt sich im Optionsmenü oder mit `/mdtesync off` abschalten; der Analyse-Einfluss ist separat abschaltbar. Mit `/mdtesync clear` lokale Community-Daten löschen und Sync deaktivieren. Bereits weitergegebene Daten verbleiben bei Empfängern. Keine externe Software oder Zugangsdaten erforderlich. Live-Erfassung, Community-Austausch und Statistik müssen im echten Client noch validiert werden.
 
 ## Mitmachen
 

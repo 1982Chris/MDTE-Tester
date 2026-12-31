@@ -1,6 +1,33 @@
 # Changelog – MDT Enhanced
 
-Die Versionshistorie dokumentiert nachvollziehbar umgesetzte Änderungen. Frühere Entwicklungsstände sind dokumentiert, aber nicht automatisch als Download verfügbar.
+Die Versionshistorie dokumentiert nachvollziehbar umgesetzte Änderungen. Frühere Entwicklungsstände sind dokumentiert. Nur ausdrücklich verlinkte Tester-Versionen stehen als Download bereit.
+
+## 0.6.13-alpha - 31.12.2026 · aktuelle Testversion
+
+- Automatische Anzeige der verfügbaren Mythic+-Saisonhistorie des aktuellen Charakters, einschließlich Runs vor Addon-Installation.
+- Getrennte Ansicht der eigenen MDTE-Messungen: keine Addition beider Quellen, keine doppelten Runs durch Vermischung.
+- Automatische Aktualisierung; historische Todeszahlen nicht verfügbar. Unvollständige/unlesbare Einträge werden ausgelassen.
+- Praktische Abnahme im WoW-Client und Lua-Laufzeittests stehen noch aus.
+
+[Tester-ZIP 0.6.13-alpha herunterladen](MDT_Enhanced_0.6.13-alpha_Tester.zip)
+
+## 0.6.12-alpha - 31.12.2026
+- Verschiebbares Statistik-Popup im dunklen Gold-Design mit Instanz-/Key-Stufen, Quote ab fünf Runs und beobachteten Todeszahlen.
+
+## 0.6.11-alpha - 31.12.2026
+- Button Eigene Statistik im Pulls-Reiter als Alternative zum Chatbefehl.
+
+## 0.6.10-alpha - 31.12.2026
+- Neubewertung zwischen Pulls mit lesbarer Gruppenbereitschaft und eigenen Cooldowns. Unlesbare Informationen und andere aktuelle Spieler-CDs bleiben unbekannt; im Kampf keine Neubewertung. Abschaltbar.
+
+## 0.6.9-alpha - 31.12.2026
+- Vorbereitung auf empirische Pull-Messwerte und begrenzten Todeskontext-Zuschlag bei ausreichenden passenden Stichproben. Das aktuelle ausgelieferte Pull-Datenpaket ist leer; keine erlernte Pull-Prognose.
+
+## 0.6.8-alpha - 31.12.2026
+- Community Sync standardmäßig aktiv (abschaltbar); Analyse separat abschaltbar. Bei mindestens zehn passenden Peer-Runs begrenzter Dungeon-Zeitdruckzuschlag. Keine individuelle Pull-Messung.
+
+## 0.6.7-alpha - 31.12.2026
+- Austausch numerischer Key-Abschlussdaten im WoW-Gruppenkanal außerhalb von Instanz und Kampf. Deduplizierung, begrenzte Datenmenge und getrennte Patch-/Saisondaten. Zwei-Client-Praxistest offen.
 
 ## 0.6.6-alpha – 31.12.2026 · aktuelle Testversion
 
