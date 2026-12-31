@@ -46,3 +46,7 @@ Historische WoW-Daten werden nur angezeigt und nicht in den Community-Datenbesta
 Teste MDTE in deinen Mythic+-Runs und teile deine Erfahrungen. Auf dem [Testerportal](https://1982chris.github.io/MDTE-Tester/#testen) findest du eine Checkliste und kannst einen Testbericht als Textdatei herunterladen. Fehler und Vorschläge können als [GitHub Issue](https://github.com/1982Chris/MDTE-Tester/issues) gemeldet werden. Bitte nenne die Addon-Version, den Dungeon, die Key-Stufe und nachvollziehbare Schritte – ohne Zugangsdaten oder andere persönliche Informationen.
 
 Entwickelt von **1982Chris**. MDT Enhanced ist ein eigenständiges, inoffizielles Community-Addon.
+
+## Synchronisierung der Projektseiten
+
+Die freigegebene öffentliche README, `CHANGELOG.md`, verlinkte Tester-ZIPs und Lizenzdateien im Hauptbranch sind die gemeinsame Quelle. Das GitHub-Testerportal und die [Projekt-Site](https://mdt-enhanced.cleverdingo1024.chatgpt.site) prüfen beim Öffnen, bei erneutem Fokus und alle fünf Minuten bei sichtbarer Seite den aktuellen Versionsstand. Bei unvollständigen Releases oder nicht erreichbarer Quelle bleibt der letzte Stand gekennzeichnet; Testerberichte und private Entwicklung bleiben getrennt. Statische Funktions-, Roadmap- und Rechtshinweise werden separat abgeglichen.
