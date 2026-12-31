@@ -29,7 +29,7 @@ Historischer Versionsstand. Downloads vorübergehend zurückgezogen; WCL-freier 
 - **Persönliche Statistik:** WoW-Saisonhistorie des Charakters (auch Runs vor Installation), getrennte MDTE-Messungen und aufklappbare Instanz-/Key-Stufen im Spiel-Popup. Historische Todeszahlen sind nicht verfügbar.
 - **Community Sync:** standardmäßig aktiver, abschaltbarer Austausch numerischer Key-Zusammenfassungen zwischen MDTE-Nutzern in der Gruppe, außerhalb von Instanzen und Kampf. Passende Stichproben können einen begrenzten Dungeon-Zeitdruckzuschlag liefern; keine validierte Prognose einzelner Pulls.
 - **Zwischen-Pull-Bewertung:** berücksichtigt lesbare Bereitschaft der Gruppe und eigene nachweisbar verfügbare oder nicht verfügbare Cooldowns außerhalb des Kampfes. Andere Spieler-CDs bleiben unbekannt.
-- **Messdaten:** historische Versionen enthielten WCL-Zauberbeobachtungen. Neuer Entwicklungsstand: ausschließlich lokale Kampflogs, lokale Statistiken und kein WCL-Import.
+- **Messdaten:** historische Versionen enthielten WCL-Zauberbeobachtungen. Neuer Entwicklungsstand: ausschließlich lokale Kampflogs, lokale Statistiken und kein WCL-Import. Private Offline-Run-Auswertung mit Filtern, Details und Stichprobengrenzen implementiert; Praxisabnahme offen.
 - **Benutzeroberfläche:** öffnet zusammen mit MDT und lässt sich andocken oder frei positionieren; Designanpassung an unterstützte MDT-Darstellungen.
 
 Die alten Testpakete wurden aus der aktuellen Download-Verteilung entfernt. Eine WCL-freie Testversion folgt nach praktischer Abnahme. [MDTE Analytics – Roadmap](ANALYTICS.md).

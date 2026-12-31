@@ -4,7 +4,7 @@ Die Versionshistorie dokumentiert nachvollziehbar umgesetzte Änderungen. Frühe
 
 ## Datenstrategie – 31.12.2026
 
-- MDTE Analytics: ausschließlich lokale Blizzard-Kampflogs im neuen Entwicklungsstand; WCL-Import gesperrt. 14 automatisierte Collector-Tests bestanden. Lokale Statistik, kein Upload.
+- MDTE Analytics: ausschließlich lokale Blizzard-Kampflogs im neuen Entwicklungsstand; WCL-Import gesperrt. 22 automatisierte Python-Tests und ein JS-DOM-Test bestanden. Private Offline-Run-Auswertung mit Build-/Saison-/Dungeon-/Key-Filtern, Pull-Kandidaten und Zauberstatistiken; kein Upload. Browser- und WoW-Praxisabnahme ausstehend.
 - Historische Downloads pausiert; WoW-Praxisabnahme und Community-Infrastruktur offen. [Roadmap](ANALYTICS.md).
 
 ## Lizenzhinweis – 31.12.2026

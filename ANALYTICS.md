@@ -5,12 +5,15 @@ Stand: 31.12.2026
 
 | Schritt | Status |
 | --- | --- |
-| WCL-Import sperren, lokale Exportquelle trennen | Implementiert, 14 Collector-Tests bestanden |
+| WCL-Import sperren, lokale Exportquelle trennen | Implementiert, 22 Python-Tests und JS-DOM-Test bestanden |
 | Private lokale SQLite- und JSON-Auswertung | Implementiert, WoW-Praxisabnahme offen |
 | WCL-freies Testerpaket | Ausstehend: Praxisabnahme und Paketprüfung |
-| Persönliche Gefahrenauswertung | Geplant |
+| Persönliche Offline-Run-Auswertung | Implementiert; Filter, letzte 200 Runs, Pull-Kandidaten und Zauberstatistiken. Browser-/WoW-Abnahme offen |
+| Persönliche Gefahrenkalibrierung, Schadensmengen und Rollenbezug | Geplant; nur anhand belastbarer Daten |
 | Freiwilliger datensparsamer Export | Geplant, kein Upload aktiv |
 | Community-Datenbank, API, Analytics-Portal | Geplant, Datenschutz und Nutzungsrechte zuerst |
 | Empirische Risikokalibrierung, Routenvorschläge | Geplant |
 
 Das bestehende MDT-Erfordernis bleibt unverändert. Persönliche Rohlogs werden nicht hochgeladen; eine zentrale Statistikplattform ist noch nicht verfügbar.
+
+Die private Offline-Ansicht verwendet nur lokale abgeschlossene Keys. Der beobachtete Todesanteil für passende Pull-Kandidaten wird erst ab zehn verschiedenen Runs und eindeutig zugeordneter Saison angezeigt. Keine Prognose oder Aussage über persönliche Tode; keine Änderung des Risikoscores.
