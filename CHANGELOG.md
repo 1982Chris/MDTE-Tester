@@ -2,6 +2,11 @@
 
 Die Versionshistorie dokumentiert nachvollziehbar umgesetzte Änderungen. Frühere Entwicklungsstände sind dokumentiert. Nur ausdrücklich verlinkte Tester-Versionen stehen als Download bereit.
 
+## Lizenzhinweis – 31.12.2026
+
+- Addon-Code: GPL-2.0-only. [Lizenz & Credits](LICENSING.md) · [Vollständiger Lizenztext](LICENSE) · [Drittanbieter-Hinweise](THIRD_PARTY_NOTICES.md).
+- Dokumentationsupdate; keine neue Addon-Version. Bestehende ZIPs sind historische Testerpakete; WCL-Datenrechte und vollständige Paketdokumentation stehen noch zur Klärung aus.
+
 ## 0.6.13-alpha - 31.12.2026 · aktuelle Testversion
 
 - Automatische Anzeige der verfügbaren Mythic+-Saisonhistorie des aktuellen Charakters, einschließlich Runs vor Addon-Installation.
