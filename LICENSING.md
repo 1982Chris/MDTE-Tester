@@ -25,3 +25,7 @@ MDTE's own addon code and associated source/generation scripts are licensed unde
 
 ## Datenstrategie – 31.12.2026
 Warcraft-Logs-Import im neuen Entwicklungsstand deaktiviert. Historische Tester-Downloads zurückgezogen; Quellcode GPL-2.0-only. Neue Messwerte ausschließlich lokal aus Blizzard-Kampflogs. Community-Datenbank noch nicht umgesetzt.
+
+## Tester-Alpha 0.6.15-alpha (01.01.2027)
+
+Das [Testerpaket](MDT_Enhanced_0.6.15-alpha_Tester.zip) enthält den lesbaren Addon-Quellcode, die TOC, den Generator sowie Lizenz- und Herkunftshinweise. Die mitgelieferten lokalen Messdaten-Vorlagen sind leer. Kein WCL-Datenbestand, keine externen Tools, keine persönlichen Daten. MDT 6.3.39 ist separate Abhängigkeit; der exakte Upstream-Quellstand ist [Tag 6.3.39](https://github.com/Nnoggie/MythicDungeonTools/tree/6.3.39), Commit 39d0dd668e02aa63c5c66b7ca08f3f98a90f58cd. Praktische WoW-Abnahme offen.

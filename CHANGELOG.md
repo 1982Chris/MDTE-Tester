@@ -2,14 +2,23 @@
 
 Die Versionshistorie dokumentiert nachvollziehbar umgesetzte Änderungen. Frühere Entwicklungsstände sind dokumentiert. Nur ausdrücklich verlinkte Tester-Versionen stehen als Download bereit.
 
-## 0.6.15-alpha – Entwicklungsstand (31.12.2026)
+## 0.6.15-alpha – 01.01.2027 · öffentliche Test-Alpha
 
-- Zusammengeführte Entwicklung: Peer-Versionsabgleich aus 0.6.14, GPLv2, lokale WCL-freie Messpakete, private Offline-Analytics und lokales Discord-Export-Lab. Noch keine Testerfreigabe, keine zentrale Datenbank, kein Upload.
+- Öffentliche Test-Alpha, ausdrücklich zur praktischen Prüfung freigegeben. Keine stabile Veröffentlichung; WoW-Praxisabnahme und Zwei-Client-Test offen.
+- Peer-Versionsabgleich über den Gruppenkanal (numerisch, ungeprüft), /mdteversion; keine automatische Installation und keine direkte GitHub-Abfrage im Spiel.
+- GPL-2.0-only für eigenen Addon-Code; vollständige Lizenz, Herkunftshinweise und Generator im ZIP. Gegnerdaten exakt gegen MDT 6.3.39 geprüft.
+- WCL-Import deaktiviert. Lokale Messdaten-Vorlagen leer; keine WCL-Messdaten, privaten Daten, externen Collector- oder Discord-Tools im Addon-ZIP.
+- Offline-Prüfung: alle 16 Lua-Dateien syntaktisch und Lua-Standardtests bestanden; Gruppentest 7.061/7.061 Prüfungen, 20 Gruppen × 20 Pulls. Separate private Analytics: 22 Python-Tests und JS-DOM-Test bestanden; Browser-/WoW-Praxisabnahme offen.
+- Keine zentrale Datenbank, kein Community-Upload und keine validierte Schadens-/Erfolgsprognose. Historische WCL-haltige ZIPs bleiben zurückgezogen.
+
+[Tester-ZIP 0.6.15-alpha herunterladen](MDT_Enhanced_0.6.15-alpha_Tester.zip)
+
+SHA-256: `96609962b946bb2d86ad9ec9d573aaf43f2a7f45a29bea9b5f22d9b4d397caec`
 
 ## Datenstrategie – 31.12.2026
 
 - MDTE Analytics: ausschließlich lokale Blizzard-Kampflogs im neuen Entwicklungsstand; WCL-Import gesperrt. 22 automatisierte Python-Tests und ein JS-DOM-Test bestanden. Private Offline-Run-Auswertung mit Build-/Saison-/Dungeon-/Key-Filtern, Pull-Kandidaten und Zauberstatistiken; kein Upload. Browser- und WoW-Praxisabnahme ausstehend.
-- Historische Downloads pausiert; WoW-Praxisabnahme und Community-Infrastruktur offen. [Roadmap](ANALYTICS.md).
+- Historische WCL-haltige Downloads bleiben zurückgezogen; 0.6.15-alpha ist eine WCL-freie Addon-Test-Alpha. WoW-Praxisabnahme und Community-Infrastruktur offen. [Roadmap](ANALYTICS.md).
 
 ## Lizenzhinweis – 31.12.2026
 
@@ -42,7 +51,7 @@ Download zurückgezogen (historisches WCL-Datenpaket).
 ## 0.6.7-alpha - 31.12.2026
 - Austausch numerischer Key-Abschlussdaten im WoW-Gruppenkanal außerhalb von Instanz und Kampf. Deduplizierung, begrenzte Datenmenge und getrennte Patch-/Saisondaten. Zwei-Client-Praxistest offen.
 
-## 0.6.6-alpha – 31.12.2026 · aktuelle Testversion
+## 0.6.6-alpha – 31.12.2026 · historische Testversion
 
 ### Neu
 - Persönliche Mythic+-Erfahrung: abgeschlossene eigene Keys lokal erfassen und nach Dungeon und Key-Stufe getrennt auswerten.

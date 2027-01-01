@@ -1,13 +1,13 @@
 # MDTE Analytics – Entwicklungsroadmap
-Stand: 31.12.2026
+Stand: 01.01.2027
 
-**Entwicklungsstand:** WCL-Import deaktiviert; nachvollziehbare Messwerte aus lokalen Blizzard-Kampflogs. Historische WCL-haltige Downloads pausiert. GPL-2.0-only für eigenen Addon-Code.
+**Entwicklungsstand:** WCL-Import deaktiviert; nachvollziehbare Messwerte aus lokalen Blizzard-Kampflogs. Historische WCL-haltige Downloads bleiben zurückgezogen. WCL-freie Addon-Test-Alpha 0.6.15-alpha freigegeben; der private Collector und die Offline-Analytics sind separat und nicht Teil des Addon-ZIPs. GPL-2.0-only für eigenen Addon-Code.
 
 | Schritt | Status |
 | --- | --- |
 | WCL-Import sperren, lokale Exportquelle trennen | Implementiert, 22 Python-Tests und JS-DOM-Test bestanden |
 | Private lokale SQLite- und JSON-Auswertung | Implementiert, WoW-Praxisabnahme offen |
-| WCL-freies Testerpaket | Ausstehend: Praxisabnahme und Paketprüfung |
+| WCL-freies Testerpaket | Addon 0.6.15-alpha freigegeben, Paketprüfung bestanden; WoW-Praxisabnahme ausstehend |
 | Persönliche Offline-Run-Auswertung | Implementiert; Filter, letzte 200 Runs, Pull-Kandidaten und Zauberstatistiken. Browser-/WoW-Abnahme offen |
 | Persönliche Gefahrenkalibrierung, Schadensmengen und Rollenbezug | Geplant; nur anhand belastbarer Daten |
 | Freiwilliger datensparsamer Export | Geplant, kein Upload aktiv |
