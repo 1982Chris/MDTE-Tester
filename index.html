@@ -85,17 +85,18 @@ document.querySelector('#reset').addEventListener('click',()=>{if(!confirm('Chec
 (()=>{let busy=false,lastSignature='';
 const $=s=>document.querySelector(s),fileName=v=>'MDT_Enhanced_'+v+'_Tester.zip';
 function parse(log,readme){
- const list=log.replace(/\r/g,'').split(/^## (?=\d+\.\d+\.\d+)/m).slice(1).map(block=>{
+ const all=log.replace(/\r/g,'').split(/^## /m).slice(1).filter(block=>/^\d+\.\d+\.\d+/.test(block)).map(block=>{
   const [header,...lines]=block.trim().split('\n'),v=header.match(/^[\d.]+[\w.-]*/)?.[0]||'',date=header.match(/\d{2}\.\d{2}\.\d{4}/)?.[0]||'';
-  return {v,date,zip:block.includes(']('+fileName(v)+')')?fileName(v):'',entries:lines.filter(x=>x.startsWith('- ')).map(x=>x.slice(2).replace(/[`*]/g,''))};
+  return {v,date,development:/\bEntwicklungsstand\b/i.test(header)&&!/dokumentierter Entwicklungsstand/i.test(header),zip:block.includes(']('+fileName(v)+')')?fileName(v):'',entries:lines.filter(x=>x.startsWith('- ')).map(x=>x.slice(2).replace(/[`*]/g,''))};
  }).filter(x=>x.v&&x.entries.length);
  const current=readme.match(/^## Aktuelle Testversion:\s*([\d.]+[\w.-]*)/m)?.[1],wow=readme.match(/WoW Retail ([\d.]+(?:\s*\/\s*[\d.]+)*)/)?.[1],mdt=readme.match(/Mythic Dungeon Tools (\d+\.\d+\.\d+)/)?.[1];
- const paused=/^\*\*Downloadstatus:\*\* PAUSIERT$/m.test(readme);
- if(!list[0]||current!==list[0].v||!wow||!mdt||(paused?list.some(x=>x.zip):(!list[0].zip||!readme.includes(list[0].zip))))throw Error('Release unvollständig');
- return {list,wow,mdt};
+ const paused=/^\*\*Downloadstatus:\*\* PAUSIERT$/m.test(readme),dev=readme.match(/^## Entwicklungsstand:\s*([\d.]+[\w.-]*)/m)?.[1];
+ const list=all.filter(x=>!x.development),development=dev?all.find(x=>x.development&&x.v===dev):null;
+ if((dev&&!development)||all.some(x=>x.development&&x.zip)||!list[0]||current!==list[0].v||!wow||!mdt||(paused?list.some(x=>x.zip):(!list[0].zip||!readme.includes(list[0].zip))))throw Error('Release unvollständig');
+ return {list,wow,mdt,development};
 }
 const el=(tag,cls,t)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(t)n.textContent=t;return n};
-function render(data){const {list,wow,mdt}=data,c=list[0];document.querySelectorAll('[data-live-version]').forEach(n=>n.textContent=c.v);document.title='MDT Enhanced · Tester-Informationen | '+c.v;
+function render(data){const {list,wow,mdt,development}=data,c=list[0];document.querySelectorAll('[data-live-version]').forEach(n=>n.textContent=c.v);document.title='MDT Enhanced · Tester-Informationen | '+c.v;
  $('#release-compat').textContent=(c.date?'Stand: '+c.date+' · ':'')+'Retail '+wow+' · MDT '+mdt;$('#install-compat').textContent='Mythic Dungeon Tools '+mdt+' muss aktiv sein. Die Testversion wurde für Retail '+wow+' vorgesehen.';
  for(const dl of document.querySelectorAll('.hero [data-paused-download], #testen .info [data-paused-download]')){if(c.zip){dl.href=c.zip;dl.download='';dl.removeAttribute('aria-disabled');dl.textContent='MDTE '+c.v+' herunterladen (ZIP)'}else{dl.removeAttribute('href');dl.removeAttribute('download');dl.setAttribute('aria-disabled','true');dl.textContent='Download pausiert'}}
  const container=$('.release-list'),opened=new Set([...container.querySelectorAll('details[open] strong')].map(n=>n.textContent));container.replaceChildren(...list.map((r,i)=>{
@@ -104,6 +105,7 @@ function render(data){const {list,wow,mdt}=data,c=list[0];document.querySelector
   if(i)row.open=opened.has(r.v);const ul=el('ul');for(const t of r.entries)ul.append(el('li','',t));row.append(ul);
   if(r.zip){const a=el('a','release-download','Testversion '+r.v+' herunterladen (ZIP)');a.href=r.zip;a.download='';row.append(a)}return row;
  }));
+ if(development){const row=el('article','card');row.append(el('h3','','Entwicklungsstand '+development.v+' · nicht freigegeben'));const ul=el('ul');for(const t of development.entries)ul.append(el('li','',t));row.append(ul);container.prepend(row)}
  document.dispatchEvent(new CustomEvent('mdte:release',{detail:list}));
 }
 async function refresh(){if(busy)return;busy=true;try{
